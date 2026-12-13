@@ -10,9 +10,19 @@ Plain steps for DJ. About 30 minutes of your time, plus waiting on Expo's build 
 
 ## 1. The build (Terminal on your MacBook Air)
 
+Open **Terminal** (press Command + Space, type Terminal, press Return). Copy and paste these lines one at a time, pressing Return after each.
+
+The first time only (this puts the app in a folder called `called-it` in your home folder, `/Users/<you>/called-it`):
+
 ```
-git clone https://github.com/RopeandRun/called-it.git   # first time only
-cd called-it
+cd ~
+git clone https://github.com/RopeandRun/called-it.git
+```
+
+Then, every time you build:
+
+```
+cd ~/called-it
 git pull
 npm install
 npx eas-cli@latest build --platform ios --profile production --auto-submit
