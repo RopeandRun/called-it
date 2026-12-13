@@ -10,7 +10,7 @@ Web version: https://ropeandruns-team-called-it.expo.app
 | Privacy Policy URL | https://ropeandruns-team-called-it.expo.app/privacy |
 | Support URL | https://ropeandruns-team-called-it.expo.app/support |
 | Terms (EULA, optional) | https://ropeandruns-team-called-it.expo.app/terms |
-| Feedback / contact email | SUPPORT_EMAIL_TBD (DJ's personal iCloud) |
+| Feedback / contact email | dmanbassett@icloud.com |
 | Category | Entertainment |
 
 ## TestFlight: Beta App Description
