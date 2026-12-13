@@ -1,0 +1,337 @@
+{
+  "pack": "Avengers: Doomsday",
+  "lockAt": "2026-12-20T00:00:00Z",
+  "lockLabel": "5:00 PM MT, Fri Dec 19",
+  "heatLevels": {
+    "strong": "Strong evidence",
+    "some": "Some evidence",
+    "rumor": "Insider rumor",
+    "longshot": "Long shot",
+    "denied": "Marvel denied it"
+  },
+  "categories": [
+    { "id": "steve", "title": "The Shield and Steve" },
+    { "id": "doom", "title": "Doom Himself" },
+    { "id": "fallen", "title": "Who Falls" },
+    { "id": "cameos", "title": "Who Shows Up" },
+    { "id": "big", "title": "The Big Picture" }
+  ],
+  "theories": [
+    {
+      "id": "shield_origin", "cat": "steve", "type": "pick", "heat": "some",
+      "title": "Where did Old Man Steve's shield come from?",
+      "theory": "Steve's shield was smashed by Thanos in Endgame, and he left to return the Stones carrying only the Stones and Mjolnir. Yet he came back as an old man holding a spotless shield for Sam. Fans think Doomsday or Secret Wars finally explains where it came from.",
+      "evidence": [
+        "The old shield shattered in the final battle and was left behind",
+        "The Russos have said Steve had to come back to the main timeline to pass the shield on",
+        "Theories range from a shield picked up in another universe to a pure time loop where the shield has no real origin"
+      ],
+      "options": [
+        "Another universe (picked up during Doomsday or Secret Wars)",
+        "Time loop: the shield has no true origin",
+        "Howard Stark or Wakanda built him a new one",
+        "The broken shield, repaired",
+        "The movie doesn't explain it"
+      ]
+    },
+    {
+      "id": "old_steve_lived", "cat": "steve", "type": "believe", "heat": "some",
+      "title": "Old Man Steve already lived through Doomsday",
+      "theory": "The old Steve on the bench in Endgame had already fought in Doomsday and Secret Wars. He picked Sam because he watched Sam prove himself in these fights.",
+      "evidence": [
+        "The teasers show a younger Steve, not the old-man version",
+        "An Endgame Encore scene shows old Steve still meeting Sam and Bucky, so he survived whatever Loki pulled him into",
+        "An insider has claimed this is how the timeline works out"
+      ]
+    },
+    {
+      "id": "steve_other_earth", "cat": "steve", "type": "believe", "heat": "strong",
+      "title": "Steve and Peggy were hidden on another Earth",
+      "theory": "Loki didn't just visit Steve and Peggy. He moved them to another universe, likely the Fantastic Four's Earth, to keep their life from damaging the timeline.",
+      "evidence": [
+        "In Endgame Encore, Loki knocks on their door in TVA gear and offers to help both of them",
+        "The final trailer shows the Fantastic Four arriving at Steve's house and asking if he's Steve Rogers",
+        "Their ship then carries him back to the main MCU Earth"
+      ]
+    },
+    {
+      "id": "son_name", "cat": "steve", "type": "pick", "heat": "strong",
+      "title": "What's Steve and Peggy's son named?",
+      "theory": "Steve and Peggy have a son, now a teenager who doesn't know his dad was Captain America. His name hasn't been officially confirmed.",
+      "evidence": [
+        "A well-known insider said back in February that the boy is named James, after Bucky",
+        "Fan-event footage reportedly has someone call him James",
+        "In the final trailer Peggy says \"Steven Grant Rogers\", which some read as the son's name"
+      ],
+      "options": ["James", "Steven", "Joseph (Steve's dad)", "Never said on screen"]
+    },
+    {
+      "id": "son_target", "cat": "steve", "type": "believe", "heat": "rumor",
+      "title": "Doom goes after Steve's son",
+      "theory": "Doom lost his own family. Steve has the family Doom lost, so Doom makes it personal by targeting the boy.",
+      "evidence": [
+        "Doom's \"stolen lives\" line plays over the heroes with their kids",
+        "In the comics, Doom takes Reed's family instead",
+        "One insider claims Doom actually kills him, which would be brutal"
+      ]
+    },
+    {
+      "id": "steve_mjolnir", "cat": "steve", "type": "believe", "heat": "strong",
+      "title": "Steve lifts Mjolnir again",
+      "theory": "Steve proves who he is to a stunned Thor by calling Mjolnir to his hand.",
+      "evidence": [
+        "The final trailer shows the hammer flying back to Steve after it knocks Doom through a window",
+        "CinemaCon footage reportedly has Thor in disbelief until Steve summons it"
+      ]
+    },
+    {
+      "id": "steve_is_loki", "cat": "steve", "type": "believe", "heat": "longshot",
+      "title": "The Steve next to Thor is really Loki",
+      "theory": "The Steve fighting beside Thor is Loki in disguise, and the trailers were edited to hide it.",
+      "evidence": [
+        "Fans spotted odd-looking CGI on Chris Evans' face in a TV spot",
+        "Thor's reaction to Steve lifting the hammer seemed strange",
+        "Against it: the final trailer shows Steve at home with his family"
+      ]
+    },
+    {
+      "id": "sam_stays_cap", "cat": "steve", "type": "believe", "heat": "some",
+      "title": "Sam stays Captain America to the end",
+      "theory": "Steve fights, but never takes the title back. Sam is still Cap when the credits roll.",
+      "evidence": [
+        "Reports say Steve plays a Nomad-style role, not Captain America",
+        "A teaser has Ant-Man call Steve \"Cap\" and then awkwardly correct himself"
+      ]
+    },
+
+    {
+      "id": "doom_face_hidden", "cat": "doom", "type": "believe", "heat": "some",
+      "title": "We never see Doom's face",
+      "theory": "Doom keeps the mask on the whole movie, so we never have to see Tony Stark's face on the villain.",
+      "evidence": [
+        "No trailer or clip has shown his face",
+        "An unmasking would force the Tony question Marvel keeps dodging"
+      ]
+    },
+    {
+      "id": "doom_is_tony", "cat": "doom", "type": "believe", "heat": "denied",
+      "title": "Doom is a Tony Stark variant",
+      "theory": "Doom is a version of Tony from another universe whose life went very differently.",
+      "evidence": [
+        "Same actor, and Marvel keeps leaning on Endgame",
+        "Kevin Feige told Empire that Doom is Victor Von Doom, not a Tony variant"
+      ]
+    },
+    {
+      "id": "doom_dreamwalk", "cat": "doom", "type": "believe", "heat": "longshot",
+      "title": "Doom is dreamwalking",
+      "theory": "RDJ's Doom is a body being controlled by someone else through dreamwalking, the trick from Multiverse of Madness.",
+      "evidence": [
+        "Dreamwalking lets a person take over a variant of themselves in another universe",
+        "Hard to buy: Marvel reportedly paid RDJ a fortune for this"
+      ]
+    },
+    {
+      "id": "doom_our_fault", "cat": "doom", "type": "believe", "heat": "strong",
+      "title": "The Avengers caused Doom's tragedy",
+      "theory": "The time heist, and Steve staying in the past, set off the collapse that killed Doom's family. Doom is the bill coming due.",
+      "evidence": [
+        "Steve says over Endgame footage that they didn't know their choices would have consequences",
+        "Doom says the heroes are living \"stolen lives\" and must give them back",
+        "Sue says Victor used to be different before he lost everything he loved"
+      ]
+    },
+    {
+      "id": "doom_family", "cat": "doom", "type": "pick", "heat": "some",
+      "title": "Who did Doom lose?",
+      "theory": "Doom stares at a tapestry of a woman and a child. Fans disagree on who they are.",
+      "evidence": [
+        "Most read the tapestry as his wife and son",
+        "Some read the first poster as a wife and daughter",
+        "One rumor says his late wife was named Valeria"
+      ],
+      "options": ["Wife and son", "Wife and daughter", "His mother", "Never really explained"]
+    },
+    {
+      "id": "doom_collector", "cat": "doom", "type": "believe", "heat": "some",
+      "title": "Doom is collecting the most powerful beings",
+      "theory": "Doom is gathering the multiverse's heaviest hitters to use as weapons or power sources.",
+      "evidence": [
+        "Fantastic Four: First Steps ended with Doom and baby Franklin",
+        "In Endgame Encore, Doom tells Banner he's come to \"collect\" him, and Banner and the Hulk vanish",
+        "The VisionQuest finale reportedly shows Doom digging Wanda out of Mount Wundagore"
+      ]
+    },
+    {
+      "id": "red_witch", "cat": "doom", "type": "believe", "heat": "some",
+      "title": "Doom's red witch is the Scarlet Witch",
+      "theory": "Doom walks with three hooded witches. The one in red is Wanda, now serving him.",
+      "evidence": [
+        "The witches wear red, purple and green, which fans match to Wanda, Clea and Sylvie",
+        "Doom reportedly pulls Wanda out of the rubble in VisionQuest",
+        "Against it: Elizabeth Olsen isn't on the cast list"
+      ]
+    },
+    {
+      "id": "doom_wins", "cat": "doom", "type": "believe", "heat": "some",
+      "title": "Doom wins (Infinity War ending)",
+      "theory": "Like Thanos, Doom gets what he wants and the heroes lose. Secret Wars picks up the pieces.",
+      "evidence": [
+        "The Russos have promised a very surprising ending, like Infinity War",
+        "Endgame Encore's TVA scene shows incursions wiping out worlds",
+        "A trailer shot of Kate Bishop looking up in horror"
+      ]
+    },
+
+    {
+      "id": "thor_dies", "cat": "fallen", "type": "believe", "heat": "some",
+      "title": "Thor dies",
+      "theory": "Thor takes on Doom alone, learns he's outmatched, and doesn't survive it.",
+      "evidence": [
+        "The trailers build to a one-on-one Thor vs. Doom fight",
+        "Doom reportedly stops Thor's axe with two fingers",
+        "Chris Hemsworth posted a tribute that read like a goodbye"
+      ]
+    },
+    {
+      "id": "bucky_dies", "cat": "fallen", "type": "believe", "heat": "rumor",
+      "title": "Bucky sacrifices himself",
+      "theory": "Bucky gives his life to save Sam and the others.",
+      "evidence": [
+        "A TikTok-fueled rumor says Reed has to physically hold back a screaming Sam",
+        "A viral plot leak lists Bucky among the dead"
+      ]
+    },
+    {
+      "id": "loki_dies", "cat": "fallen", "type": "believe", "heat": "rumor",
+      "title": "Doom wipes out the TVA, Loki included",
+      "theory": "Doom clears Loki out of the way so he can take control of the multiverse.",
+      "evidence": [
+        "An insider claimed in February that Doom kills everyone at the TVA, including Loki",
+        "Loki barely appears in the marketing"
+      ]
+    },
+    {
+      "id": "xavier_dies", "cat": "fallen", "type": "believe", "heat": "some",
+      "title": "Professor X dies",
+      "theory": "Charles Xavier doesn't make it out of Doomsday.",
+      "evidence": [
+        "His teaser line: death comes for everyone",
+        "The X-Mansion is in ruins and the students are missing",
+        "A viral plot leak lists Xavier among the dead"
+      ]
+    },
+    {
+      "id": "cameo_deaths", "cat": "fallen", "type": "believe", "heat": "rumor",
+      "title": "Tobey's Spider-Man and Hugh's Wolverine show up just to die",
+      "theory": "Two legacy heroes appear early only to be killed, to show how dangerous Doom is.",
+      "evidence": [
+        "An insider posted that both die at the beginning of the movie",
+        "Neither actor is on the official cast list"
+      ]
+    },
+    {
+      "id": "johnny_franklin_live", "cat": "fallen", "type": "believe", "heat": "some",
+      "title": "Johnny Storm and Franklin survive",
+      "theory": "Whatever happens to everyone else, Johnny and baby Franklin make it to Secret Wars.",
+      "evidence": [
+        "A popular theory, given Franklin's power and his place in the comics' Secret Wars"
+      ]
+    },
+
+    {
+      "id": "hulk_shows", "cat": "cameos", "type": "believe", "heat": "some",
+      "title": "The Hulk shows up in Doomsday",
+      "theory": "After Doom grabs him in Endgame Encore, the Hulk appears in this movie, maybe as Doom's weapon.",
+      "evidence": [
+        "Doom takes Banner from a bunker two miles underground",
+        "The Russos have said the Hulk is involved in Doom's story",
+        "Against it: Ruffalo isn't on the cast list, and some think it sets up Secret Wars instead"
+      ]
+    },
+    {
+      "id": "storm_wolverine", "cat": "cameos", "type": "believe", "heat": "longshot",
+      "title": "Storm and Wolverine are hiding in the movie",
+      "theory": "They're in the film but were cut out of every trailer to protect the surprise.",
+      "evidence": [
+        "The Russos have admitted altering shots in past Avengers marketing",
+        "No direct evidence for Doomsday"
+      ]
+    },
+    {
+      "id": "deadpool_avx", "cat": "cameos", "type": "believe", "heat": "rumor",
+      "title": "Deadpool crashes the Avengers vs. X-Men fight",
+      "theory": "Deadpool is part of the X-Mansion brawl, edited out of the footage shown so far.",
+      "evidence": [
+        "Multiple sources have claimed he's in that fight",
+        "The fan-event version of the scene appeared to be edited"
+      ]
+    },
+    {
+      "id": "holland_spidey", "cat": "cameos", "type": "believe", "heat": "longshot",
+      "title": "Tom Holland's Spider-Man appears",
+      "theory": "Peter Parker swings in despite being left off the cast list.",
+      "evidence": [
+        "The Brand New Day extended cut was tied to Doomsday",
+        "Marvel and Sony still haven't confirmed him"
+      ]
+    },
+    {
+      "id": "sentry_key", "cat": "cameos", "type": "believe", "heat": "rumor",
+      "title": "The Sentry is the key to stopping Doom",
+      "theory": "Bob Reynolds is the one hero Doom actually fears, and he plays a huge role, maybe even holding back a colliding Earth.",
+      "evidence": [
+        "A common fan line: Sentry is the only one who scares Doom",
+        "A viral plot leak has Sentry physically slowing an incoming Earth",
+        "Some think he's the one who handles Mjolnir, not Steve"
+      ]
+    },
+    {
+      "id": "thor_odinforce", "cat": "cameos", "type": "believe", "heat": "some",
+      "title": "Thor taps into the Odinforce",
+      "theory": "Thor powers up with his father's power for the Doom fight.",
+      "evidence": [
+        "Thor's lightning is gold instead of blue in some trailer shots",
+        "Could just be color grading"
+      ]
+    },
+
+    {
+      "id": "ff_world_falls", "cat": "big", "type": "believe", "heat": "some",
+      "title": "The Fantastic Four's world is the first to fall",
+      "theory": "An incursion destroys the Fantastic Four's universe, which is why they come to the main MCU Earth.",
+      "evidence": [
+        "The Fantastic Four pick up Steve, then show up alongside the main Avengers",
+        "The final trailer shows what incursions now look like"
+      ]
+    },
+    {
+      "id": "battleworld", "cat": "big", "type": "believe", "heat": "longshot",
+      "title": "Battleworld starts forming",
+      "theory": "By the end, Doom is already stitching together the patchwork world from the comics' Secret Wars.",
+      "evidence": [
+        "Doomsday leads straight into Secret Wars",
+        "A viral leak claims the movie ends with a final incursion and Battleworld"
+      ]
+    },
+    {
+      "id": "valeria", "cat": "big", "type": "believe", "heat": "rumor",
+      "title": "Reed and Sue have a daughter named Valeria",
+      "theory": "Doom helps deliver Reed and Sue's daughter, and they name her Valeria, after Doom's late wife.",
+      "evidence": [
+        "In the comics, Doom helps deliver Valeria and becomes her godfather",
+        "An insider says the movie follows that story"
+      ]
+    },
+    {
+      "id": "credits_scenes", "cat": "big", "type": "pick", "heat": "some",
+      "title": "How many post-credits scenes?",
+      "theory": "Marvel always teases what's next. How many times do we stay in our seats?",
+      "evidence": [
+        "Reports say the scenes set up Secret Wars",
+        "The movie reportedly runs about 2h 30m with credits"
+      ],
+      "options": ["None", "1", "2", "3 or more"]
+    }
+  ]
+}

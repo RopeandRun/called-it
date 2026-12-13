@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="55%" r="75%">
+      <stop offset="0" stop-color="#103322"/>
+      <stop offset="0.55" stop-color="#07170f"/>
+      <stop offset="1" stop-color="#020604"/>
+    </radialGradient>
+    <radialGradient id="worldA" cx="35%" cy="70%" r="80%">
+      <stop offset="0" stop-color="#1d3a2a"/>
+      <stop offset="0.6" stop-color="#0a1811"/>
+      <stop offset="1" stop-color="#040a07"/>
+    </radialGradient>
+    <radialGradient id="worldB" cx="65%" cy="25%" r="80%">
+      <stop offset="0" stop-color="#1a3426"/>
+      <stop offset="0.6" stop-color="#09150f"/>
+      <stop offset="1" stop-color="#030806"/>
+    </radialGradient>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5dff9a" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#5dff9a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pin" cx="36%" cy="30%" r="72%">
+      <stop offset="0" stop-color="#f2fff6"/>
+      <stop offset="0.3" stop-color="#9fb3a8"/>
+      <stop offset="0.75" stop-color="#3c4a43"/>
+      <stop offset="1" stop-color="#1a221e"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".6"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- two worlds closing in -->
+  <circle cx="860" cy="120" r="330" fill="url(#worldB)"/>
+  <circle cx="860" cy="120" r="330" fill="none" stroke="#3dff86" stroke-opacity=".55" stroke-width="5" filter="url(#soft)"/>
+  <circle cx="860" cy="120" r="330" fill="none" stroke="#a8ffc8" stroke-opacity=".5" stroke-width="2"/>
+  <circle cx="140" cy="1010" r="360" fill="url(#worldA)"/>
+  <circle cx="140" cy="1010" r="360" fill="none" stroke="#3dff86" stroke-opacity=".55" stroke-width="5" filter="url(#soft)"/>
+  <circle cx="140" cy="1010" r="360" fill="none" stroke="#a8ffc8" stroke-opacity=".5" stroke-width="2"/>
+
+  <!-- rune ring -->
+  <circle cx="530" cy="530" r="300" fill="url(#core)"/>
+  <circle cx="530" cy="530" r="318" fill="none" stroke="#3dff86" stroke-opacity=".28" stroke-width="3"/>
+  <circle cx="530" cy="530" r="296" fill="none" stroke="#3dff86" stroke-opacity=".35" stroke-width="10" stroke-dasharray="4 18 22 18 10 30"/>
+  <circle cx="530" cy="530" r="272" fill="none" stroke="#3dff86" stroke-opacity=".18" stroke-width="2"/>
+
+  <!-- energy checkmark -->
+  <path d="M360 548 L478 682 L742 368" stroke="#2bff73" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".7" filter="url(#glow)"/>
+  <path d="M360 548 L478 682 L742 368" stroke="#3dff86" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M360 548 L478 682 L742 368" stroke="#d9ffe6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- steel rivets -->
+  <g filter="url(#shadow)">
+    <circle cx="360" cy="548" r="46" fill="url(#pin)"/>
+    <circle cx="478" cy="682" r="46" fill="url(#pin)"/>
+    <circle cx="742" cy="368" r="58" fill="url(#pin)"/>
+  </g>
+  <g fill="none" stroke="#3dff86" stroke-width="5" stroke-opacity=".9">
+    <circle cx="360" cy="548" r="46"/>
+    <circle cx="478" cy="682" r="46"/>
+    <circle cx="742" cy="368" r="58"/>
+  </g>
+  <g fill="#3dff86">
+    <circle cx="360" cy="548" r="12"/>
+    <circle cx="478" cy="682" r="12"/>
+    <circle cx="742" cy="368" r="15"/>
+  </g>
+</svg>

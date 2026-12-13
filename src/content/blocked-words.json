@@ -1,0 +1,5 @@
+{
+  "note": "Kept in step with has_blocked_words() in supabase/migrations. npm test checks they match.",
+  "stems": ["fuck", "shit", "cunt", "bitch", "nigg", "fagg", "motherf", "whore", "slut", "retard", "asshole", "dickhead"],
+  "words": ["dick", "cock", "pussy", "fag", "twat", "kike", "spic", "chink", "tranny", "rape", "raped", "rapist", "wanker", "bastard", "cum", "tits", "porn", "nazi"]
+}
