@@ -13,7 +13,11 @@
   },
   "submit": {
     "production": {
-      "ios": {}
+      "ios": {
+        "appName": "Called It: Movie Theories",
+        "language": "en-US",
+        "sku": "calledit-ios"
+      }
     }
   }
 }

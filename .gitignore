@@ -42,3 +42,4 @@ yarn-error.*
 
 # local test output
 test-results/
+e2e/shots/

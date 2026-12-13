@@ -36,6 +36,11 @@
         }
       ]
     ],
-    "owner": "ropeandruns-team"
+    "owner": "ropeandruns-team",
+    "extra": {
+      "eas": {
+        "projectId": "131398a8-a086-4695-a82a-528a14a0b134"
+      }
+    }
   }
 }
