@@ -1,0 +1,60 @@
+# Builds the web version (also the Privacy, Terms and Support pages) and publishes it to
+# Expo Hosting at https://called-it.expo.app on every push to main.
+# Needs the EXPO_TOKEN secret (repo Settings, Secrets and variables, Actions).
+name: Deploy web
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-web
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Check
+        run: npx tsc --noEmit && npm test
+
+      - name: Ready to deploy?
+        id: token
+        env:
+          EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
+        run: |
+          if [ -z "$EXPO_TOKEN" ]; then
+            echo "::warning::Add the EXPO_TOKEN secret to deploy. Checks passed; skipping deploy."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: expo/expo-github-action@v8
+        if: steps.token.outputs.ok == 'true'
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+
+      - name: Link the Expo project
+        if: steps.token.outputs.ok == 'true'
+        run: eas init --non-interactive --force
+
+      - name: Export
+        if: steps.token.outputs.ok == 'true'
+        run: npx expo export -p web
+
+      - name: Deploy
+        if: steps.token.outputs.ok == 'true'
+        run: eas deploy --prod --non-interactive
